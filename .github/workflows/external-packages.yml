@@ -97,7 +97,7 @@ jobs:
       - name: Print matrix-element information
         run: echo '${{ matrix.package }}, ${{ matrix.github_repo }}, ${{ matrix.github_branch }}, ${{ matrix.cmd_install }}'
 
-      - uses: actions/setup-python@ec52d0af729a7c50ced4261d17a07916f43f5b8e
+      - uses: actions/setup-python@bb5e5575e12eb054fcabfc659449102a2e4d0c9d
         with:
           python-version: "3.11"
 
@@ -168,7 +168,7 @@ jobs:
           persist-credentials: false
 
       - name: Set up pixi
-        uses: prefix-dev/setup-pixi@ad1da6449d9e506fd127fd67ab2d054a769f6a94 # v0.11.2
+        uses: prefix-dev/setup-pixi@d1af373bdf6d2a003fc7eb787cdc422fc85ab0aa # v0.11.4
         with:
           run-install: false
 
